@@ -1,0 +1,15 @@
+{
+  "name": "aivo-meetings",
+  "displayName": "Aivo Meeting Follow-up",
+  "version": "1.0.0",
+  "description": "Check who promised what, compare deadlines and draft a follow-up from meetings you shared with Aivo Notetaker. Requires eligible Aivo Pro access.",
+  "author": { "name": "Freya Tech", "url": "https://aivolabs.eu/" },
+  "homepage": "https://aivolabs.eu/notetaker/",
+  "license": "Proprietary",
+  "keywords": ["aivo", "meetings", "follow-up", "deadlines", "action-items"],
+  "icon": "./aivo.png",
+  "documentationUrl": "https://aivolabs.eu/notetaker/#assistant-sharing",
+  "privacyPolicyUrl": "https://aivolabs.eu/privacy/#assistant-sharing",
+  "supportUrl": "https://aivolabs.eu/about/#notetaker-support",
+  "termsOfServiceUrl": "https://aivolabs.eu/terms/"
+}

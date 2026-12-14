@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aivo-notetaker": {
+      "type": "http",
+      "url": "https://aivo-server-production.up.railway.app/mcp"
+    }
+  }
+}
